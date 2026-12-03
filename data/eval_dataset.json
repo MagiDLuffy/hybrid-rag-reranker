@@ -1,0 +1,50 @@
+[
+  {
+    "question": "What is the memory starting address for the External ROM when EA = 0 in the 8051?",
+    "ground_truth": "0000H"
+  },
+  {
+    "question": "What does the acronym DPTR stand for, and what is its function as described in the text?",
+    "ground_truth": "DPTR stands for Data Pointer. Using this, it points the external data memory location."
+  },
+  {
+    "question": "In the ALP for performing factorial, which instruction moves the data from the external memory address pointed by DPTR into the accumulator A?",
+    "ground_truth": "MOVX A,@DPTR"
+  },
+  {
+    "question": "What are the three cornerstones of information security as defined in the excerpt?",
+    "ground_truth": "Confidentiality, Integrity and Availability"
+  },
+  {
+    "question": "How is an Embedded System defined in terms of its composition and function?",
+    "ground_truth": "An Electronic/Electro mechanical system which is designed to perform a specific function and is a combination of both hardware and firmware (Software)"
+  },
+  {
+    "question": "How many gates can an FPGA accommodate compared to programmable read-only memory chips?",
+    "ground_truth": "An FPGA can accommodate several thousand gates, whereas programmable read-only memory chips are restricted to a few hundred."
+  },
+  {
+    "question": "What must be the state of the EA Pin if program addresses exceed 0FFFH when using the Internal ROM?",
+    "ground_truth": "The EA Pin must be pulled HIGH."
+  },
+  {
+    "question": "How many bytes of RAM does the 8051 usually have built-in for temporary storage of data and auxiliary variables?",
+    "ground_truth": "128/256 bytes of RAM"
+  },
+  {
+    "question": "Which specific registers are designated for 8-bit addresses in the register indirect addressing mode, and which register is used for 16-bit addresses?",
+    "ground_truth": "R0 and R1 are used for 8-bit addresses, and DPTR is used for 16-bit addresses."
+  },
+  {
+    "question": "In the 8051 assembly language program for adding 2 16 bit numbers, what instruction is used to load the DPTR register?",
+    "ground_truth": "MOV DPTR,#2040H"
+  },
+  {
+    "question": "What are the consequences if the deadline of a task is missed in a Hard Real-Time Embedded System?",
+    "ground_truth": "The task must be completed within the defined time interval, otherwise the result or output may not be accepted."
+  },
+  {
+    "question": "When an embedded system runs constantly, what is the necessity regarding actions like run, stop, and wake up?",
+    "ground_truth": "There is a necessity to limit power dissipation for actions like run, stop and wake up."
+  }
+]

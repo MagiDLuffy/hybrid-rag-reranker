@@ -1,0 +1,11 @@
+pypdf
+langchain-text-splitters
+sentence-transformers
+chromadb
+openai
+python-dotenv
+ragas
+datasets
+numpy
+rank-bm25
+streamlit

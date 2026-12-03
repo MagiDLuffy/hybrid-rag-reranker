@@ -1,0 +1,19 @@
+{
+  "1. Vector Only (Baseline)": {
+    "Recall@5": 1.0,
+    "MRR": 1.0,
+    "Avg_Latency_ms": 19.3
+  },
+  "2. Hybrid (Vector + BM25 RRF)": {
+    "Recall@5": 1.0,
+    "MRR": 0.958,
+    "Avg_Latency_ms": 20.3
+  },
+  "3. Hybrid + Cross-Encoder Rerank": {
+    "Recall@5": 1.0,
+    "MRR": 1.0,
+    "Avg_Latency_ms": 1035.9,
+    "Faithfulness": 1.0,
+    "Answer_Relevancy": 0.917
+  }
+}
